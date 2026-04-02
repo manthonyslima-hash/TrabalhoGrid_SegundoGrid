@@ -1,0 +1,55 @@
+.container {
+    display:grid;
+    grid-template-columns: 200px 1fr 200px;
+    grid-template-rows:80px 1fr 1fr 80px;
+    grid-template-areas:
+    "header header header"
+    "ad1 content sidebar"
+    "ad2 content sidebar"
+    "foooter footer footer";
+    height: 100vh;
+    gap: 10px;
+    padding: 10px;
+}
+
+header
+{
+    grid-area: header;
+    background:aqua;
+    color:black;
+}
+
+nav
+{
+    grid-area: sidebar;
+    background:lightgreen;
+    color:black;
+}
+
+main
+{
+    grid-area: content;
+    background:paleturquoise;
+    color:black;
+}
+
+.AD1
+{
+    grid-area: ad1;
+    background:lightskyblue;
+    color:black;
+}
+
+.AD2
+{
+    grid-area: ad2;
+    background:lightgreen;
+    color:black;
+}
+
+footer 
+{
+    grid-area: footer;
+    background:powderblue;
+    color:black;
+}
